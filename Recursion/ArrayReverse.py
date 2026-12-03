@@ -7,7 +7,11 @@ class ReverseArray:
             return
         arr[i], arr[j] = arr[j], arr[i]
         self.rec(arr, i + 1, j - 1)
-
-arr = [4,9,1,6,22]
+arr  = []
+print("Ener array size: ")
+n = int(input())
+print(f"Enter {n} elements in the array")
+for i in range(0, n):
+    arr.append(int((input())))
 obj = ReverseArray()
 obj.rec(arr)
